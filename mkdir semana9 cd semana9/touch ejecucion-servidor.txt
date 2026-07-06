@@ -1,0 +1,16 @@
+Al ejecutar el comando node server.js, se inicia el servidor desarrollado con Node.js y queda preparado para recibir solicitudes de los usuarios a través del puerto configurado.
+
+2. ¿Qué mensaje aparece en la terminal?
+
+En la terminal aparece un mensaje indicando que el servidor se encuentra en funcionamiento y escuchando en un puerto, por ejemplo:
+
+Servidor iniciado en http://localhost:3000
+
+3. ¿Qué sucede cuando visitas la ruta /estado?
+
+Al acceder a la ruta http://localhost:3000/estado, el servidor responde con un objeto en formato JSON que confirma que la API está funcionando correctamente. Un ejemplo de la respuesta es:
+
+{
+  "estado": "Servidor funcionando",
+  "servicio": "API comunitaria"
+}
